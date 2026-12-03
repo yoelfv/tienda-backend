@@ -50,6 +50,10 @@
     "installId": "20d8bb22fac45f3fc8086043405362523651a655268a059cbd31553df7950394"
   },
   "allowScripts": {
-    "better-sqlite3@12.8.0": true
+    "better-sqlite3@12.8.0": true,
+    "esbuild@0.28.2": true,
+    "esbuild@0.25.12": true,
+    "@swc/core@1.16.22": true,
+    "core-js-pure@3.51.0": true
   }
 }
