@@ -16,10 +16,10 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.65.0",
-    "@strapi/plugin-users-permissions": "5.65.0",
-    "@strapi/provider-upload-cloudinary": "5.65.0",
-    "@strapi/strapi": "5.65.0",
+    "@strapi/plugin-cloud": "5.68.0",
+    "@strapi/plugin-users-permissions": "5.68.0",
+    "@strapi/provider-upload-cloudinary": "5.68.0",
+    "@strapi/strapi": "5.68.0",
     "better-sqlite3": "12.8.0",
     "date-fns": "4.4.0",
     "pg": "^8.20.0",
